@@ -6,16 +6,16 @@ PSRC's implementation of ActivitySim is structurally based on MTC's Travel Model
     - In order to produce the drive-to-transit skims, we added [a script to the Soundcast repository](https://github.com/psrc/soundcast/blob/master/scripts/utils/pnr_skims.py) that performs a mixed-mode assignment for park-and-ride trips.
     - Specific changes made to config files include:
          - removing the following mode columns and rows from trip/tour_mode_choice.csv, and trip/tour_mode_choice.yml:
-                - DRIVE_LOC
-                - DRIVE_EXP
-                - DRIVE_HVY
-                - DRIVE_COM
-                - DRIVE_LRF
+             - DRIVE_LOC
+             - DRIVE_EXP
+             - DRIVE_HVY
+             - DRIVE_COM
+             - DRIVE_LRF
          - adding a generic mode DRIVE_TRN (TRN for general transit)
          - replacing any instance of submode-specific skims with the generic skim
-                - e.g. DRV_EXP_WLK_IWAIT -> DRV_TRN_WLK_IWAIT 
-                - these changes needed to be made in:
-                      - trip_mode_choice.csv
-                      - trip_mode_choice_annotate_trips_preprocessor.csv
-                      - tour_mode_choice.csv
-                      - tour_mode_choice_annotate_choosers_preprocessor.csv
+            - e.g. DRV_EXP_WLK_IWAIT -> DRV_TRN_WLK_IWAIT 
+            - these changes needed to be made in:
+               - trip_mode_choice.csv
+               - trip_mode_choice_annotate_trips_preprocessor.csv
+               - tour_mode_choice.csv
+               - tour_mode_choice_annotate_choosers_preprocessor.csv
