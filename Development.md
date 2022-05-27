@@ -18,3 +18,7 @@ In order to produce the drive-to-transit skims, we added [a script to the Soundc
      - trip_mode_choice_annotate_trips_preprocessor.csv
      - tour_mode_choice.csv
      - tour_mode_choice_annotate_choosers_preprocessor.csv
+
+### Auto-Ownership Model
+- For now, we have borrowed SEMCOG's specification and estimated with our 2018 survey. 
+- We added a residential density variable (number of units/area), which has been significant. The idea is that the number of cars a household can own may be limited by parking availability (on-street, driveways, garages). Areas with higher densities may have less space to park more cars.  
