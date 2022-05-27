@@ -21,4 +21,8 @@ In order to produce the drive-to-transit skims, we added [a script to the Soundc
 
 ### Auto-Ownership Model
 - For now, we have borrowed SEMCOG's specification and estimated with our 2018 survey. 
-- We added a residential density variable (number of units/area), which has been significant. The idea is that the number of cars a household can own may be limited by parking availability (on-street, driveways, garages). Areas with higher densities may have less space to park more cars.  
+- We added a residential density variable (number of units/area), which has been significant. The idea is that the number of cars a household can own may be limited by parking availability (on-street, driveways, garages). Areas with higher densities may have less space to park more cars.
+
+### School-Location Model
+- We added a column to the landuse file called 'GSENROLL', which has enrollment for elementary/middle school.
+- 'GSENROLL' has been added to destination_choice_size_terms and used for the gradeschool alternative in school location. 
